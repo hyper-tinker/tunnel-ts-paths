@@ -1,0 +1,1 @@
+Reads tsconfig JSON from stdin to verify path aliases used across ssh-tunneled web workspaces, printing summary counts with strict exit codes.
